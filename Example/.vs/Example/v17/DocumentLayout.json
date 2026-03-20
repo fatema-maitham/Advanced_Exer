@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Documents\\Advanced Programming\\Example\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C28A9F7-18FE-46A0-8DE4-AFDC21C8B47D}|Example\\Example.csproj|c:\\users\\user\\documents\\advanced programming\\example\\example\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C28A9F7-18FE-46A0-8DE4-AFDC21C8B47D}|Example\\Example.csproj|solutionrelative:example\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C28A9F7-18FE-46A0-8DE4-AFDC21C8B47D}|Example\\Example.csproj|c:\\users\\user\\documents\\advanced programming\\example\\example\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C28A9F7-18FE-46A0-8DE4-AFDC21C8B47D}|Example\\Example.csproj|solutionrelative:example\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Documents\\Advanced Programming\\Example\\Example\\Employee.cs",
+              "RelativeDocumentMoniker": "Example\\Employee.cs",
+              "ToolTip": "C:\\Users\\USER\\Documents\\Advanced Programming\\Example\\Example\\Employee.cs",
+              "RelativeToolTip": "Example\\Employee.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T20:16:06.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Documents\\Advanced Programming\\Example\\Example\\Program.cs",
+              "RelativeDocumentMoniker": "Example\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\Documents\\Advanced Programming\\Example\\Example\\Program.cs",
+              "RelativeToolTip": "Example\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T20:15:32.134Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

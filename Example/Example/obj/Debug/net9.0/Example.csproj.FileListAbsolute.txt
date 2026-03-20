@@ -1,0 +1,14 @@
+C:\Users\USER\Documents\Advanced Programming\Example\Example\bin\Debug\net9.0\Example.exe
+C:\Users\USER\Documents\Advanced Programming\Example\Example\bin\Debug\net9.0\Example.deps.json
+C:\Users\USER\Documents\Advanced Programming\Example\Example\bin\Debug\net9.0\Example.runtimeconfig.json
+C:\Users\USER\Documents\Advanced Programming\Example\Example\bin\Debug\net9.0\Example.dll
+C:\Users\USER\Documents\Advanced Programming\Example\Example\bin\Debug\net9.0\Example.pdb
+C:\Users\USER\Documents\Advanced Programming\Example\Example\obj\Debug\net9.0\Example.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Documents\Advanced Programming\Example\Example\obj\Debug\net9.0\Example.AssemblyInfoInputs.cache
+C:\Users\USER\Documents\Advanced Programming\Example\Example\obj\Debug\net9.0\Example.AssemblyInfo.cs
+C:\Users\USER\Documents\Advanced Programming\Example\Example\obj\Debug\net9.0\Example.csproj.CoreCompileInputs.cache
+C:\Users\USER\Documents\Advanced Programming\Example\Example\obj\Debug\net9.0\Example.dll
+C:\Users\USER\Documents\Advanced Programming\Example\Example\obj\Debug\net9.0\refint\Example.dll
+C:\Users\USER\Documents\Advanced Programming\Example\Example\obj\Debug\net9.0\Example.pdb
+C:\Users\USER\Documents\Advanced Programming\Example\Example\obj\Debug\net9.0\Example.genruntimeconfig.cache
+C:\Users\USER\Documents\Advanced Programming\Example\Example\obj\Debug\net9.0\ref\Example.dll
